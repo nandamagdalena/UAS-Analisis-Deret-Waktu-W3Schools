@@ -1,0 +1,2 @@
+MAE_seluruh_testing,RMSE_seluruh_testing,MAPE_persen_hanya_aktual_nonzero,n_testing,n_aktual_nonzero_untuk_MAPE,n_aktual_zero_tidak_dihitung_dalam_MAPE
+20.671102452776267,25.972062559339744,26.565891818287458,31,18,13

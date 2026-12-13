@@ -1,0 +1,3 @@
+seri,ADF_statistik,ADF_pvalue,ADF_keputusan_5%,KPSS_statistik,KPSS_pvalue,KPSS_keputusan_5%
+Training level,-2.833615533915845,0.053630143249618484,Gagal tolak H0,0.7949711254752093,0.01,Tolak H0 (indikasi tidak stasioner)
+Training differencing-1,-11.569121013761878,3.13331805046706e-21,Tolak H0 (indikasi stasioner),0.06264681936482873,0.1,Gagal tolak H0 (indikasi stasioner)
